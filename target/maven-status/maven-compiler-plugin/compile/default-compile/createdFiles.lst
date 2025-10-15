@@ -1,0 +1,4 @@
+com\mycompany\gestionreservas\Reserva.class
+com\mycompany\gestionreservas\EliminarReservaServlet.class
+com\mycompany\gestionreservas\ReservaServlet.class
+com\mycompany\gestionreservas\ListaReservasServlet.class
